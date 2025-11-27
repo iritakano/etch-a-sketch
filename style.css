@@ -1,0 +1,15 @@
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    border: 1px solid black;
+    width: 480px;
+    height: 480px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.gridbox{
+    border: 1px solid black;
+}

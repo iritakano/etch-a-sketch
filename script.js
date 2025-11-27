@@ -1,24 +1,26 @@
 const cont = document.querySelector(".container");
-const num = 16;
-const gridNumber = num * num;
+let num = 16;
 const contWidth = cont.clientWidth;
 const contHeight = cont.clientHeight;
 
-for(let i = 1; i <= gridNumber; i++){
-    const newGrid = document.createElement("div");
-    newGrid.classList.add("gridbox")
-    newGrid.style.width = `${contWidth / num}px`;
-    newGrid.style.height = `${contHeight / num}px`
-    cont.appendChild(newGrid);
-}
+function createGrid(gridNumber){
+    cont.innerHTML = "";
+    for(let i = 1; i <= gridNumber * gridNumber; i++){
+        const newGrid = document.createElement("div");
+        newGrid.classList.add("gridbox")
+        newGrid.style.width = `${contWidth / num}px`;
+        newGrid.style.height = `${contHeight / num}px`
+        cont.appendChild(newGrid);
+    }
 
-const grids = document.querySelectorAll(".gridbox");
+    const grids = document.querySelectorAll(".gridbox");
 
-grids.forEach(grid => {
-    grid.addEventListener("mouseover", () => {
-        grid.style.backgroundColor = "black";
+    grids.forEach(grid => {
+        grid.addEventListener("mouseover", () => {
+            grid.style.backgroundColor = "black";
     })
 })
+}
 
 const gridBtn = document.createElement("button");
 const page = document.querySelector(".page");
@@ -27,6 +29,9 @@ gridBtn.textContent = "Choose grid size";
 page.prepend(gridBtn);
 
 gridBtn.addEventListener("click", () => {
-    prompt("Enter how many squares you would like per side (Max 100): ");
+    const squares = prompt("Enter how many squares you would like per side (Max 100): ");
+    num = Number(squares);
+    createGrid(num);
 })
 
+createGrid(num);

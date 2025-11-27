@@ -31,7 +31,17 @@ page.insertBefore(gridBtn, cont);
 gridBtn.addEventListener("click", () => {
     const squares = prompt("Enter how many squares you would like per side (Max 100): ");
     num = Number(squares);
-    createGrid(num);
+
+    if(isNaN(num) || num < 1){
+        alert("Please enter a valid number greater than 0.")
+    }
+
+    else if(num > 100){
+        alert("Maximum allowed is 100.")
+    }
+    else{
+        createGrid(num);
+    }
 })
 
 createGrid(num);

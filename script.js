@@ -20,3 +20,8 @@ grids.forEach(grid => {
     })
 })
 
+const gridBtn = document.createElement("button");
+const page = document.querySelector(".page");
+
+gridBtn.textContent = "Choose grid size";
+page.prepend(gridBtn);

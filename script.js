@@ -26,7 +26,7 @@ const gridBtn = document.createElement("button");
 const page = document.querySelector(".page");
 
 gridBtn.textContent = "Choose grid size";
-page.prepend(gridBtn);
+page.insertBefore(gridBtn, cont);
 
 gridBtn.addEventListener("click", () => {
     const squares = prompt("Enter how many squares you would like per side (Max 100): ");

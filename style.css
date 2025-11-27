@@ -2,14 +2,52 @@
     box-sizing: border-box;
 }
 
+body{
+    font-size: 16px;
+    font-family: geo, sans-serif;
+    background-color: red;
+}
+
+.page{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
 .container{
-    border: 1px solid black;
+    border: 10px solid black;
     width: 480px;
     height: 480px;
     display: flex;
     flex-wrap: wrap;
+    margin: 30px;
+    background-color: white;
+    border-radius: 10px;
 }
 
 .gridbox{
     border: 1px solid black;
 }
+
+button{
+    font-family: geo, sans-serif;
+    font-size: 1.5rem;
+    padding: 7px;
+    border-radius: 10px;
+    transition: transform 0.2s ease;
+}
+
+h1{
+    font-family: orbitron, sans-serif;
+    color: gold;
+    text-shadow: 2px 2px black;
+}
+
+button:hover{
+    background-color: gold;
+    transform: scale(1.15);
+    transition: transform 0.2s ease;
+}
+

@@ -35,3 +35,14 @@ gridBtn.addEventListener("click", () => {
 })
 
 createGrid(num);
+
+const clearBtn = document.createElement("button");
+clearBtn.textContent = "Clear";
+page.append(clearBtn);
+
+clearBtn.addEventListener("click", () => {
+    const grids = document.querySelectorAll(".gridbox");
+    grids.forEach(grid => {
+        grid.style.backgroundColor = "";
+    })
+})

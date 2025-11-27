@@ -12,3 +12,11 @@ for(let i = 1; i <= gridNumber; i++){
     cont.appendChild(newGrid);
 }
 
+const grids = document.querySelectorAll(".gridbox");
+
+grids.forEach(grid => {
+    grid.addEventListener("mouseover", () => {
+        grid.style.backgroundColor = "black";
+    })
+})
+
